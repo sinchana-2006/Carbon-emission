@@ -1,0 +1,6 @@
+site_id,activity_type,unit,value,activity_date,meta
+1,electricity,kWh,1200,2025-11-01,{"region":"IN-KA"}
+1,electricity,kWh,1100,2025-11-02,{"region":"IN-KA"}
+1,diesel,litre,50,2025-11-01,{}
+1,car_mileage,km,150,2025-11-02,{"vehicle":"sedan"}
+1,flight_short,passenger_km,800,2025-11-03,{}
